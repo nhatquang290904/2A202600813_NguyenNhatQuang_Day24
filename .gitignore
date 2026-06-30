@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.python-version
+*.egg-info/
+.venv/
+venv/
+answers_50q.json
+reports/*.json
+!reports/.gitkeep
+!answers_50q.json
+!reports/ragas_50q.json
+!reports/judge_results.json
+!reports/guard_results.json
